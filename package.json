@@ -50,7 +50,7 @@
     "mongoose": "^8.13.2",
     "motion": "^12.38.0",
     "nanoid": "^5.1.5",
-    "next": "16.0.10",
+    "next": "16.4.5",
     "papaparse": "^5.5.3",
     "postcss": "^8.5.3",
     "puppeteer": "^24.10.2",
@@ -82,7 +82,6 @@
     "baseline-browser-mapping": "^2.10.32",
     "eslint": "^9",
     "eslint-config-next": "15.3.0",
-    "playwright": "^1.53.1",
     "typescript": "^5"
   }
 }
