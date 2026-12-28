@@ -2,7 +2,7 @@
   "name": "gg-pickleball",
   "version": "0.1.0",
   "engines": {
-    "node": ">=20.0.0"
+    "node": "22.x"
   },
   "private": true,
   "scripts": {
@@ -21,7 +21,7 @@
     "@radix-ui/react-popover": "^1.1.7",
     "@radix-ui/react-slot": "^1.2.0",
     "@radix-ui/themes": "^3.2.1",
-    "@sentry/nextjs": "^9.24.0",
+    "@sentry/nextjs": "^10.78.2",
     "@stripe/react-stripe-js": "^6.6.0",
     "@stripe/stripe-js": "^9.8.0",
     "@tailwindcss/postcss": "^4.1.3",
