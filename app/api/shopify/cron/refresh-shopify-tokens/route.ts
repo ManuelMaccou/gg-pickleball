@@ -14,7 +14,7 @@
 //
 // Schedule: Daily at 3am UTC (or any low-traffic time)
 // Railway cron command:
-//   curl -X POST http://localhost:3000/api/shopify/cron/refresh-shopify-tokens -H "x-cron-secret: 3b73d1c4c4aa112e63b26d96af923ef7"
+//   curl -X POST http://localhost:3000/api/shopify/cron/refresh-shopify-tokens -H "x-cron-secret: $CRON_SECRET"
 
 import { NextRequest, NextResponse } from 'next/server';
 import connectToDatabase from '@/lib/mongodb';

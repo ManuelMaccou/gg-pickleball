@@ -1,7 +1,7 @@
 // app/api/cron/process-commissions/route.ts
 
-// curl -X POST https://gg-pickleball-production-9f94.up.railway.app/api/shopify/cron/process-commissions -H "x-cron-secret: 3b73d1c4c4aa112e63b26d96af923ef7"
-// curl -X POST http://localhost:3000/api/shopify/cron/process-commissions -H "x-cron-secret: 3b73d1c4c4aa112e63b26d96af923ef7"
+// curl -X POST https://gg-pickleball-production-9f94.up.railway.app/api/shopify/cron/process-commissions -H "x-cron-secret: $CRON_SECRET"
+// curl -X POST http://localhost:3000/api/shopify/cron/process-commissions -H "x-cron-secret: $CRON_SECRET"
 
 // Secured POST endpoint that processes pending and held CommissionRecords.
 // On day 30+, evaluates each record for risk and charges accordingly.
